@@ -262,7 +262,7 @@ function bodyMassIndex(weight, height) {
 let bmi = bodyMassIndex(70, 1.7);
 ```
 
-> :bulb: Ohjelmointirakenteiden hahmottaminen helpottuu, kun käytetään sisennyksiä ja tarvittaessa tyhjiä rivejä koodilohkojen välissä. Atom- ja VisualStudio Code -editorin käyttäjät voivat hyödyntää Atom Beautify -laajennusta. Se tekee koodista automaattisesti paremmin luettavaa. Myös Linter- ja hinter-laajennukset ohjaavat oikeaan kirjoitustapaan.
+> :bulb: Ohjelmointirakenteiden hahmottaminen helpottuu, kun käytetään sisennyksiä ja tarvittaessa tyhjiä rivejä koodilohkojen välissä. Atom- ja VisualStudio Code -editorin käyttäjät voivat hyödyntää Beautify-laajennusta. Se tekee koodista automaattisesti paremmin luettavaa. Myös Linter- ja Hinter-laajennukset ohjaavat oikeaan kirjoitustapaan.
 
 ## Callback-funktiot
 Callback-funktiot ovat palvelimissa suoritettavan javascript-koodin keskeinen osa. Palvelimella on yleensä useita yhtäaikaisia käyttäjiä, jolloin palvelinsovellus ei voi jäädä odottamaan pitkäkestoisen toiminnon valmistumista, vaan ohjelman suorituksen on jatkuttava. Javascriptin tapahtumajonoa käsittelevä event loop mahdollistaa asynkronisen ohjelman suorituksen. Callback-funktiot ovat yleisin tapa hyödyntää tätä ominaisuutta.
