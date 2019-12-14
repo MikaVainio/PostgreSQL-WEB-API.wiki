@@ -5,7 +5,7 @@ Javascript on kielenä erittäin joustava, ja sitä voi kirjoittaa lähes miten 
 * Muuttujat merkitään varatulla sanalla `let`.
 * Muuttujien ja vakioiden nimet kirjoitetaan pienellä alkukirjaimella ja ilman välilyöntejä tai alaviivaa, esimerkiksi  `userName` (Camel Case).
 * Luokkien nimet kirjoitetaan isolla alkukirjaimella ja merkitään varatulla sanalla `class`, esimerkiksi `class User`
-* Lauseet päätetään puolipisteeseen `;`, koodilohkon loppumerkin `}` perään ei kirjoiteta puolipistettä.
+* Lauseet päätetään puolipisteeseen `;`, koodilohkon loppumerkin `}` perään ei kirjoiteta puolipistettä. Puolipisteen voi myös jättää kirjoittamatta, koska tulkki tunnistaa myös rivinvaihdon lauseen loppumerkkinä. 
 * Kommentit alkavat `//`-merkinnällä. Monirivinen kommentti alkaa `/*`-merkinnällä ja päättyy `*/`-merkintään.
 
 > :bulb: Esimekkejä voi testata REPL-konsolissa. Sen saa käynnistettyä kirjoittamalla komennon `node`ja painamalla `enter`. REPL-konsoli suljetaan komennolla `CTRL` `d`.
