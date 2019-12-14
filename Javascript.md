@@ -253,13 +253,19 @@ switch(userName) {
 Javascript on ensisijaisesti funktionaalinen ohjelmointikieli, vaikka siinä onkin myös oliokielen ominaisuudet.
 Funktion perusrakenne ja käyttö ilmenee seuraavasta esimerkistä:
 ```javascript
-// Funktion määrittely
+// Funktion määrittely perinteiseen tapaan
 function bodyMassIndex(weight, height) {
     return weight / (height * height);
 }
 
+// Määrittely ES6:n tapaan
+const bodyMassIndexV2 = (weight, height) => {
+    return weight / (height * height);
+}
 // Funktion käyttäminen
 let bmi = bodyMassIndex(70, 1.7);
+let bmi2 = bodyMassIndexV2(77, 1.7);
+console.log(`bmi on ${bmi} ja bmi2 on ${bmi2}`);
 ```
 
 > :bulb: Ohjelmointirakenteiden hahmottaminen helpottuu, kun käytetään sisennyksiä ja tarvittaessa tyhjiä rivejä koodilohkojen välissä. Atom- ja VisualStudio Code -editorin käyttäjät voivat hyödyntää Beautify-laajennusta. Se tekee koodista automaattisesti paremmin luettavaa. Myös Linter- ja Hinter-laajennukset ohjaavat oikeaan kirjoitustapaan.
