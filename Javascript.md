@@ -123,7 +123,7 @@ Suurempi tai yhtäsuuri | `>=` | `if (age >= 18) // 18 tai yli 18`
 Pienempi | `<` | `if (age < 3) // alle 3`
 Pienempi tai yhtäsuuri | `<=` | `if (age <= 65) // 65 tai sen alle`
 
-> :warning: Varo sekaannusta nuolifunktioon `=>`. Se ei ole vertailuoperaattori, vaan lyhennysmerkintä funktiosta. Ks. [Callback funktio ](https://github.com/MikaVainio/Huoltotietokanta/wiki#vanha-ja-uusi-tapa-kirjoittaa-koodia). 
+> :warning: Varo sekaannusta nuolifunktioon `=>`. Se ei ole vertailuoperaattori, vaan lyhennysmerkintä funktiosta. Ks. [Callback funktio ](https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki/Javascript/_edit#callback-funktiot). 
 
 ## Loogiset operaattorit
 | Operaatio | Operaattori | Esimerkki |
