@@ -5,11 +5,12 @@ Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rak
 | Termi | Merkitys |
 |----|----|
 | API | Application Programming Interface. Sovellusrajapinta on määrittely siitä, missä muodossa sovellukset vaihtavat tietoja keskenään. |
-| Arrow function | Nuolifunktio on ES6:n mukainen tapa kirjoittaa anonyymi funktio call back -funktioita käytettäessä. Parametrinä käytettävä nimetön funktio `function(param1, param2)`korvataan merkinnällä `(param1, param2) =>` |
+| Arrow function | Nuolifunktio on ES6:n mukainen tapa kirjoittaa anonyymi funktio call back -funktioita käytettäessä. Parametrinä käytettävä nimetön funktio `function(param1, param2)`korvataan merkinnällä `(param1, param2) =>`. |
 | Back end | Sovelluksen palvelimella suoritettava osa, jonka tehtävänä on tietovarastojen käyttäminen, käyttäjien hallinta, ym. taustalla suoritettavien tehtävien hoitaminen. |
 | Call back | Funktiolle annetaan parametriksi toinen funktio. Ohjelman suoritus voi jatkua ennen kuin parametriksia annetun funktion suoritus on päättynyt. |
 | CRUD | Create, Read, Update and Delete. Tietojen lisääminen, lukeminen ja poistaminen. Viittaa tietovarastojen perustoimintoihin. |
 | ES6 | ECMAScript version 6 on European Computer Manufacturers Association -järjestön standardi, joka määrittelee javascript-koodin ominaisuudet ja syntaksin. Harjoituksissa on käytetty tätä syntaksia. Vanhemmissa ohjeissa saattaa olla erilainen syntaksi, mutta koodi toimii edelleen. |
 | Front end | Sovelluksen osa, joka tarjoaa käyttöliittymät ja selaimessa suoritettavat sovelluksen osat. |
+| HTTP | Hyper Text Transfer Protocol määrittelee selaimen ja web-palvelimen välisen liikenteen muodon. Selain lähettää palvelimelle erilaisia pyyntöjä (request) ja saa niihin vastauksia (response) https://tools.ietf.org/html/rfc2616 |
 | JSON | JavaScript Object Notation on tietojen esitystapa, jossa objektiin kuuluvat ominaisuudet esitetään avain-arvopareina. Avaimet sijoitetaan lainausmerkkien sisään. Tämä poikkeaa normaalista javascriptin objektien esitystavasta. https://www.w3schools.com/js/js_json_intro.asp |
 | Node.js | Ajoympäristö ja ekosysteemi, jonka avulla voidaan luoda palvelinsovelluksia javascript-ohjelmointikielellä. Perustuu Googlen V8 javascript-moottoriin. https://nodejs.org/en/about/ |
