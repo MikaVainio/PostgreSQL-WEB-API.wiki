@@ -317,3 +317,4 @@ otherFunction()
 ```
 # Koodin modulointi
 Jos kaikki ohjelmakoodi kirjoitetaan yhteen tiedostoon, sen hallinnasta ja lukemisesta tulee hankalaa. Suuremmat ohjelmat kannattaa jakaa moduleihin, jotka tallennetaan omina tiedostoinaan. Moduleista julkaistaan muualla käytettäväksi luokkia, objekteja ja funktioita. Eri tiedostoon tallennettu moduli otetaan käyttöön muualla joko kokonaan tai tarpeellisilta osin.
+Node-ympäristössä tämä on helppoa `module.exports`toiminnon avulla:
