@@ -267,7 +267,7 @@ let bmi = bodyMassIndex(70, 1.7);
 let bmi2 = bodyMassIndexV2(77, 1.7);
 console.log(`bmi on ${bmi} ja bmi2 on ${bmi2}`);
 ```
-Edellisessä esimerkissä bobyMassIndexV2-funktiota käsiteltiin kuten muuttujaa. Javascriptin muuttujat ovat itseasiassa objekteja, jolloin niihin voi sijoittaa funktioita. Olion metodit ovat itseasiassa olioon sijoitettuja funktioita.
+Edellisessä esimerkissä bobyMassIndexV2-funktiota käsiteltiin kuten muuttujaa. Javascriptin muuttujat ovat itseasiassa objekteja, jolloin niihin voi sijoittaa funktioita. Olion metodit ovat käytännössä olioon sijoitettuja funktioita.
 > :bulb: Ohjelmointirakenteiden hahmottaminen helpottuu, kun käytetään sisennyksiä ja tarvittaessa tyhjiä rivejä koodilohkojen välissä. Atom- ja VisualStudio Code -editorin käyttäjät voivat hyödyntää Beautify-laajennusta. Se tekee koodista automaattisesti paremmin luettavaa. Myös Linter- ja Hinter-laajennukset ohjaavat oikeaan kirjoitustapaan.
 
 ## Callback-funktiot
@@ -315,3 +315,5 @@ mainFunction(callbackFunction)
 // Suoritetaan tavanomainen funktio
 otherFunction()
 ```
+# Koodin modulointi
+Jos kaikki ohjelmakoodi kirjoitetaan yhteen tiedostoon, sen hallinnasta ja lukemisesta tulee hankalaa. Suuremmat ohjelmat kannattaa jakaa moduleihin, jotka tallennetaan omina tiedostoinaan. Moduleista julkaistaan muualla käytettäväksi luokkia, objekteja ja funktioita. Eri tiedostoon tallennettu moduli otetaan käyttöön muualla joko kokonaan tai tarpeellisilta osin.
