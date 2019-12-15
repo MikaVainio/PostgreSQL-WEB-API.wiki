@@ -316,6 +316,52 @@ mainFunction(callbackFunction)
 // Suoritetaan tavanomainen funktio
 otherFunction()
 ```
+## Asyncronous operations
+I/O-operaatioita varten on usein käytettävissä sekä synkroninen että asynkroninen metodi. Synkronista metodia käytettäessä operaatio suoritetaan loppuun ennen kuin siirrytään seuraavaan toimintoon. Asynkronisessa toiminnossa seuraava toiminto voidaan suorittaa heti, vaikka I/O-operaatiota ei olisi vielä saatu päätökseen. Uusimmat Node.js-versiot eivät enää salli asynkronisten toimintojen käyttöä ilman callback-funktiota.
+```javascript
+// Otetaan tiedostonkäsittelykirjasto käyttöön
+const fs = require('fs');
+
+// Luetaan tiedosto synkronisesti muuttujaan --Blocking code
+var content = fs.readFileSync(__dirname + '/README.md', 'utf-8');
+
+//Ilmoitetaan konsolilla prosessin eteneminen
+console.log(content);
+console.log('seuraava tehtävä alkoi')
+
+/* Luetaan tiedosto asynkronisesti ja palautetaan sisältö
+   käyttämällä Callback-funktiota --NonBlocking code */
+   fs.readFile(__dirname + '/README.md', function (err, data) {
+      if (err) return console.error(err);
+      console.log(data.toString());
+   });
+
+//Ilmoitetaan konsolilla prosessin eteneminen
+console.log('seuraava tehtävä alkoi')
+```
+> :bulb: ES2017-spesifikaation mukaisessa javascript-koodissa ohjelmoija voi luoda omia asynkronisia funktioita. Yksinkertainen esimerkki löytyy [täältä](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function).
+
+## Promise
+Monimutkaisessa sovelluksessa saatta olla useita kymmeniä callback-funtioita, joista osa on sisäkkäisiä. Koodista tulee vaikeasti luettavaa ja muutosten tekeminen saattaa muuttua painajaiseksi. Tällaisesta ohjelmasta käytetään yleisesti termiä callback hell. Uusimmissa javascript-ohjelmissa on käytetty promise-objektia liiallisten callback-funktioiden välttämiseksi. Seuraavassa koodikatkelmassa on esimerkki:
+
+```javascript
+// Luodaan promise-objekti
+const promise = new Promise((resolve, reject) => {
+// Tehdään jotain aikaavievää...
+// Tutkitaan onnistuiko tehtävä
+if (success) {
+  resolve(value); // Palautetaan arvo
+  }
+else {
+  reject(error); // Annetaan virheilmoitus
+  }
+});
+
+// Käytetään promise-objektia
+promise.then(result => console.log(`Tulokseksi saatiin ${result}`));
+
+```
+
 # Koodin modulointi
 Jos kaikki ohjelmakoodi kirjoitetaan yhteen tiedostoon, sen hallinnasta ja lukemisesta tulee hankalaa. Suuremmat ohjelmat kannattaa jakaa moduleihin, jotka tallennetaan omina tiedostoinaan. Moduleista julkaistaan muualla käytettäväksi luokkia, objekteja ja funktioita. Eri tiedostoon tallennettu moduli otetaan käyttöön muualla joko kokonaan tai tarpeellisilta osin.
 Node-ympäristössä tämä on helppoa `module.exports`toiminnon avulla:
