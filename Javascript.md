@@ -325,3 +325,12 @@ module.exports = {
     bodyMassIndexV2
 }
 ```
+Esimerkissä julkaistaan kaksi funktiota muualla sovelluksessa käytettäväksi. Käyttöönotto tapahtuu `require()`komennon avulla. Seuraavassa esimerkissä otetaan käyttöön samassa hakemistossa sijaitsevan `funces.js`-tiedoston jaetut funktiot ja objektit.
+```javascript
+// Otetaan käyttöön modulin funces julkaistut funktiot
+const funcs = require('./funces')
+
+// Käytetään modulin bmi-funktiota
+let myBmi = funcs.bodyMassIndex(77, 1.7)
+console.log(`Painoineksi on ${myBmi}`)
+```
