@@ -7,6 +7,7 @@ Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rak
 | API | Application Programming Interface. Sovellusrajapinta on määrittely siitä, missä muodossa sovellukset vaihtavat tietoja keskenään. |
 | Arrow function | Nuolifunktio on ES6:n mukainen tapa kirjoittaa anonyymi funktio call back -funktioita käytettäessä. Parametrinä käytettävä nimetön funktio `function(param1, param2)`korvataan merkinnällä `(param1, param2) =>`. |
 | Back end | Sovelluksen palvelimella suoritettava osa, jonka tehtävänä on tietovarastojen käyttäminen, käyttäjien hallinta, ym. taustalla suoritettavien tehtävien hoitaminen. |
+| Blocking code | Sovellus odottaa toiminnon päättymistä, ennen kuin se jatkaa muun koodin suorittamista. -> Synkroninen toiminto |
 | Call back | Funktiolle annetaan parametriksi toinen funktio. Ohjelman suoritus voi jatkua ennen kuin parametriksia annetun funktion suoritus on päättynyt. |
 | CRUD | Create, Read, Update and Delete. Tietojen lisääminen, lukeminen ja poistaminen. Viittaa tietovarastojen perustoimintoihin. |
 | ES6 | ECMAScript version 6 on European Computer Manufacturers Association -järjestön standardi, joka määrittelee javascript-koodin ominaisuudet ja syntaksin. Harjoituksissa on käytetty tätä syntaksia. Vanhemmissa ohjeissa saattaa olla erilainen syntaksi, mutta koodi toimii edelleen. ES6 on vuodelta 2015. http://www.ecma-international.org/ecma-262/6.0/ |
@@ -15,5 +16,6 @@ Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rak
 | JSON | JavaScript Object Notation on tietojen esitystapa, jossa objektiin kuuluvat ominaisuudet esitetään avain-arvopareina. Avaimet sijoitetaan lainausmerkkien sisään. Tämä poikkeaa normaalista javascriptin objektien esitystavasta. https://www.w3schools.com/js/js_json_intro.asp |
 | Middleware | Luokat tai funktiot, jotka pystyvät lukemaan ja tulkitsemaan HTTP-pyyntöjen sisältöä. |
 | Node.js | Ajoympäristö ja ekosysteemi, jonka avulla voidaan luoda palvelinsovelluksia javascript-ohjelmointikielellä. Perustuu Googlen V8 javascript-moottoriin. https://nodejs.org/en/about/ |
+| Nonblocking code | Sovellus ei jää odottamaan toiminnon valmistumista, vaan jatkaa koodin suorittamista -> asnynkroninen toiminto |
 | REST | Representational State Transfer on arkkitehtuuri, joka määrittelee yleisellä tasolla 6 periaatetta, joiden mukaisesti web-sovellukset pitäisi rakentaa. https://en.wikipedia.org/wiki/Representational_state_transfer |
 | Router | Palvelimen toiminto, joka huolehtii asiakkaan ohjaamisesta oikealle sivulle tai oikean datan lähettämisestä HTTP-pyyntöön sisältyneen URL:n perusteella. |
