@@ -13,5 +13,6 @@ Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rak
 | Front end | Sovelluksen osa, joka tarjoaa käyttöliittymät ja selaimessa suoritettavat sovelluksen osat. |
 | HTTP | Hyper Text Transfer Protocol määrittelee selaimen ja web-palvelimen välisen liikenteen muodon. Selain lähettää palvelimelle erilaisia pyyntöjä (request) ja saa niihin vastauksia (response) https://tools.ietf.org/html/rfc2616 |
 | JSON | JavaScript Object Notation on tietojen esitystapa, jossa objektiin kuuluvat ominaisuudet esitetään avain-arvopareina. Avaimet sijoitetaan lainausmerkkien sisään. Tämä poikkeaa normaalista javascriptin objektien esitystavasta. https://www.w3schools.com/js/js_json_intro.asp |
+| Middleware | Luokat tai funktiot, jotka pystyvät lukemaan ja tulkitsemaan HTTP-pyyntöjen sisältöä. |
 | Node.js | Ajoympäristö ja ekosysteemi, jonka avulla voidaan luoda palvelinsovelluksia javascript-ohjelmointikielellä. Perustuu Googlen V8 javascript-moottoriin. https://nodejs.org/en/about/ |
 | REST | Representational State Transfer on arkkitehtuuri, joka määrittelee yleisellä tasolla 6 periaatetta, joiden mukaisesti web-sovellukset pitäisi rakentaa. https://en.wikipedia.org/wiki/Representational_state_transfer |
