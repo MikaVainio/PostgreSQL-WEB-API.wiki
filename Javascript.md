@@ -1,4 +1,5 @@
 # Javasript koodin kirjoittaminen
+Pelvelimella kirjoitettava koodi poikkeaa yleensä selainta varten kirjoitetusta koodista. Back end -ohjelmoinnissa huomiota kiinnitetään suorituskykyyn ja skaalautuvuuteen. Pyrkimyksenä on tuottaa asynkronista ohjelman suoritusta tukevaa koodia. Käytettävät valmiit kirjastot auttava tässä. Kun luo ohjelmaa noudattamalla kirjaston dokumentaation esimerkkejä, suorituskyvyn ylläpito ei yleensä muodostu ongelmaksi. Jos olet joskus kirjoittanut javascript-koodia selaimelle, pystyt myös tuottamaan palvelinkoodia. 
 # Oikea kirjoitusasu
 Javascript on kielenä erittäin joustava, ja sitä voi kirjoittaa lähes miten tahansa. Koodi on luettavampaa ja virheitä syntyy vähemmän, kun noudatat seuraavia sääntöjä:
 * Vakiot merkitään varatulla sanalla `const`.
