@@ -48,5 +48,5 @@ const createWorker = (request, response) => {
     })
 }
 ```
-
+> :warning: Harjoituksen valmiissa ohjelmakoodissa ei ole virheenkäsittely. Vakavat virheet pysäyttävät palvelimen. Myöhemmissä harjoituksissa sovellukseen lisätään rutiinit käyttäjästä, verkon toiminnasta ja itse datasta johtuvien virheiden hallintaan.
 
