@@ -26,7 +26,8 @@ Tietokantaan halutaan syöttää tarkastuskäyntien tietoja. Pääasiallisena la
 ## Arkkitehtuuri
 Palvelimet perustuvat avoimeen lähdekoodiin. Tietokantapalvelimena on PostgreSQL-palvelin, jonka tietoja käsitellään SQL-komennoilla. Palvelimen pääkäyttö ja pääosa raportoinnista hoidetaan erillisillä sovelluksilla. Pääkäyttö tapahtuu PG Admin ohjelmalla. Raportoinnissa käytetää PowerPivot for Excel -laajennusta [Npgsql](https://www.npgsql.org/)-rajapinnan kautta. Raportointi on rajattu tämän harjoituksen ulkopuolelle. Tietokantapalvelimen ja backend-palvelmimen välinen yhteys toteutetaan [Node-postgres-kirjaston](https://node-postgres.com/) avulla.
 
-REST-API-rajapinnan palvelut tuotetaan [Node.js](https://nodejs.org/en/about/)-pohjaisella [Express-kirjastoon](https://expressjs.com/) pohjautuvan HTTP-palvelimen avulla.
+REST-API-rajapinnan palvelut tuotetaan [Node.js](https://nodejs.org/en/about/)-pohjaisella [Express-kirjastoon](https://expressjs.com/) pohjautuvan HTTP-palvelimen avulla. Tietoja HTTP-palvelimen ja -asiakkaan välillä välitetään JSON-muodossa. Palvelimen ohjelmointikielenä on Javascript (ES6) ja palvelimen asynroniset toiminnot on toteutettu callback-funtioita käyttämällä.  
 ### Palvelimet
 ### Sovelluksen modulit
+Sovellus koostuu kahdesta ohjelmamodulista. `index.js` on palvelimen pääohjelma, joka huolehtii myös reititityksestä. `queries.js` on moduli, joka tarjoaa yhteyden tietokantaan.
 ![](https://github.com/MikaVainio/PostgreSQL-WEB-API/blob/master/WikiSnippets/Pictures/HTTP-PDU%20(1).png)
