@@ -30,4 +30,22 @@ REST-API-rajapinnan palvelut tuotetaan [Node.js](https://nodejs.org/en/about/)-p
 ### Palvelimet
 ### Sovelluksen modulit
 Sovellus koostuu kahdesta ohjelmamodulista. `index.js` on palvelimen pääohjelma, joka huolehtii myös reititityksestä. `queries.js` on moduli, joka tarjoaa yhteyden tietokantaan.
+
+Palvelin vastaanottaa HTTP-sanomia, joiden metodi, URL ja varsinaiseen sisältöön (body) kuuluvat avain-arvo-parit aikaansaavat tarvittavat tietokantaoperaatiot. Seuraavassa kaaviossa on kuvattu tietueen lisäys ja siihen liittyvät funktiot.
 ![](https://github.com/MikaVainio/PostgreSQL-WEB-API/blob/master/WikiSnippets/Pictures/HTTP-PDU%20(1).png)
+Palvelin lähettää asiakkaalle vastauksena HTTP-statuskoodin ja tarvittavat tiedot JSON-muodossa. Niiden muodostus tapahtuu `queries.js`-tiedostossa. Seuraavassa koodikatkelmassa on tietueen lisäykseen liittyvä koodi kokonaisuudessaan.
+```javascript
+// Uuden työntekijän lisäys
+const createWorker = (request, response) => {
+    const {givenname, surname} = request.body // Tietokannassa tyontekija_id on laskuri (serial), joten sitä ei anneta
+
+    pool.query('INSERT INTO tyontekija (etunimi, sukunimi) VALUES ($1, $2)', [givenname, surname], (error, results) => {
+        if (error) {
+            throw error
+        }
+        response.status(201).send(`Uusi yöntekijä lisätty `) 
+    })
+}
+```
+
+
