@@ -20,7 +20,7 @@ Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rak
 | REST | Representational State Transfer on arkkitehtuuri, joka määrittelee yleisellä tasolla 6 periaatetta, joiden mukaisesti web-sovellukset pitäisi rakentaa. https://en.wikipedia.org/wiki/Representational_state_transfer |
 | Router | Palvelimen toiminto, joka huolehtii asiakkaan ohjaamisesta oikealle sivulle tai oikean datan lähettämisestä HTTP-pyyntöön sisältyneen URL:n perusteella. |
 # Määrittely ja suunnittelu
-Back end -sovelluksen tarkoituksena on siirtää tietoja PostgreSQL-tietokannan ja asiakassovelluksen välillä HTTP-protokollan avulla. Sovelluksen avulla halutaan ylläpitää asiakkaiden, työntekijöiden, ja työmaiden perustietoja. Tärkein tehtävä on tarkastuskäyntien syöttäminen. Käytössä on valmis tietokanta, joka toimii erillisessä PostgreSQL-tietokantapalvelimessa. Tietokannan rakenne on määritelty 
+Back end -sovelluksen tarkoituksena on siirtää tietoja PostgreSQL-tietokannan ja asiakassovelluksen välillä HTTP-protokollan avulla. Sovelluksen avulla halutaan ylläpitää asiakkaiden, työntekijöiden, ja työmaiden perustietoja. Tärkein tehtävä on tarkastuskäyntien syöttäminen. Käytössä on valmis tietokanta, joka toimii erillisessä PostgreSQL-tietokantapalvelimessa. Tietokannan rakenne on määritelty etukäteen. Rakenne on kuvattu [käsitemallissa.](https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki/2.-Tietokanta#tietokannan-rakenne)
 ## Asiakkaan tarpeet
 ## Arkkitehtuuri
 ### Palvelimet
