@@ -21,8 +21,12 @@ Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rak
 | Router | Palvelimen toiminto, joka huolehtii asiakkaan ohjaamisesta oikealle sivulle tai oikean datan lähettämisestä HTTP-pyyntöön sisältyneen URL:n perusteella. |
 # Määrittely ja suunnittelu
 Back end -sovelluksen tarkoituksena on siirtää tietoja PostgreSQL-tietokannan ja asiakassovelluksen välillä HTTP-protokollan avulla. Sovelluksen avulla halutaan ylläpitää asiakkaiden, työntekijöiden, ja työmaiden perustietoja. Tärkein tehtävä on tarkastuskäyntien syöttäminen. Käytössä on valmis tietokanta, joka toimii erillisessä PostgreSQL-tietokantapalvelimessa. Tietokannan rakenne on määritelty etukäteen. Rakenne on kuvattu [käsitemallissa.](https://github.com/MikaVainio/PostgreSQL-WEB-API/wiki/2.-Tietokanta#tietokannan-rakenne)
-## Asiakkaan tarpeet
+## Tavoitteet
+Tietokantaan halutaan syöttää tarkastuskäyntien tietoja. Pääasiallisena laitteena tarkastajat käyttävät älypuhelimia ja tabletteja. Front end -sovelluksia ei vielä ole suunniteltu, mutta todennäköisin vaihtoehto on HTML 5 ja CSS 3 -tekniikoihin perustuva web-sivusto. Myös erillisen asiakassovelluksen rakentaminen on mahdollista. HTTP-protokollaan perustuva REST API mahdollistaa molempien vaihtoehtojen rakentamisen sekä sovelluksen osien sijoittamisen erillisille palvelimille joko fyysisesti tai virtuaalisesti.
 ## Arkkitehtuuri
+Palvelimet perustuvat avoimeen lähdekoodiin. Tietokantapalvelimena on PostgreSQL-palvelin, jonka tietoja käsitellään SQL-komennoilla. Palvelimen pääkäyttö ja pääosa raportoinnista hoidetaan erillisillä sovelluksilla. Pääkäyttö tapahtuu PG Admin ohjelmalla. Raportoinnissa käytetää PowerPivot for Excel -laajennusta [Npgsql](https://www.npgsql.org/)-rajapinnan kautta. Raportointi on rajattu tämän harjoituksen ulkopuolelle. Tietokantapalvelimen ja backend-palvelmimen välinen yhteys toteutetaan [Node-postgres-kirjaston](https://node-postgres.com/) avulla.
+
+REST-API-rajapinnan palvelut tuotetaan Node.js-pohjaiselle Express-kirjatoon pohjautuvan HTTP-palvelimen avulla. 
 ### Palvelimet
 ### Sovelluksen modulit
 ![](https://github.com/MikaVainio/PostgreSQL-WEB-API/blob/master/WikiSnippets/Pictures/HTTP-PDU%20(1).png)
