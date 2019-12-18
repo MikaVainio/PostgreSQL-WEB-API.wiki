@@ -31,7 +31,7 @@ REST-API-rajapinnan palvelut tuotetaan [Node.js](https://nodejs.org/en/about/)-p
 ### Sovelluksen modulit
 Sovellus koostuu kahdesta ohjelmamodulista. `index.js` on palvelimen pääohjelma, joka huolehtii myös reititityksestä. `queries.js` on moduli, joka tarjoaa yhteyden tietokantaan.
 
-Palvelin vastaanottaa HTTP-sanomia, joiden metodi, URL ja varsinaiseen sisältöön (body) kuuluvat avain-arvo-parit aikaansaavat tarvittavat tietokantaoperaatiot. Seuraavassa kaaviossa on kuvattu tietueen lisäys ja siihen liittyvät funktiot. `indes.js`-tiedostossa viitataan `queries.js`-tiedostoon käyttämällä oliota `db`.
+Palvelin vastaanottaa HTTP-sanomia, joiden metodi, URL ja varsinaiseen sisältöön (body) kuuluvat avain-arvo-parit aikaansaavat tarvittavat tietokantaoperaatiot. Seuraavassa kaaviossa on kuvattu tietueen lisäys ja siihen liittyvät funktiot. `indes.js`-tiedostossa viitataan `queries.js`-tiedostoon käyttämällä oliota `db`. Se on määritelty `índex.js`-tiedostossa komennolla `db = require(./index.js)`.
 ![](https://github.com/MikaVainio/PostgreSQL-WEB-API/blob/master/WikiSnippets/Pictures/HTTP-PDU%20(1).png)
 
 Palvelin lähettää asiakkaalle vastauksena HTTP-statuskoodin ja tulosjoukon JSON-muodossa tai yksinkertaisen tekstimuotoisen viestin silloin, kun varsinaista tulosjoukkoa ei ole. Vastaus muodostetaan `queries.js`-tiedostossa. Seuraavassa koodikatkelmassa on tietueen lisäykseen liittyvä koodi kokonaisuudessaan.
@@ -48,5 +48,5 @@ const createWorker = (request, response) => {
     })
 }
 ```
-> :warning: Harjoituksen valmiissa ohjelmakoodissa ei ole virheenkäsittelyä. Vakavat virheet pysäyttävät palvelimen. Myöhemmissä harjoituksissa sovellukseen lisätään rutiinit käyttäjästä, verkon toiminnasta ja itse datasta johtuvien virheiden hallintaan.
+> :warning: Harjoituksen valmiissa ohjelmakoodissa ei ole kunnollista virheenkäsittelyä. Vakavat virheet pysäyttävät palvelimen. Myöhemmissä harjoituksissa sovellukseen lisätään rutiinit käyttäjästä, verkon toiminnasta ja itse datasta johtuvien virheiden hallintaan.
 
