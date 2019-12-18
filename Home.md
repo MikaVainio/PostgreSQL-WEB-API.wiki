@@ -36,15 +36,15 @@ Palvelin vastaanottaa HTTP-sanomia, joiden metodi, URL ja varsinaiseen sisältö
 
 Palvelin lähettää asiakkaalle vastauksena HTTP-statuskoodin ja tulosjoukon JSON-muodossa tai yksinkertaisen tekstimuotoisen viestin silloin, kun varsinaista tulosjoukkoa ei ole. Vastaus muodostetaan `queries.js`-tiedostossa. Seuraavassa koodikatkelmassa on tietueen lisäykseen liittyvä koodi kokonaisuudessaan.
 ```javascript
-// Uuden työntekijän lisäys
+// Uuden työntekijän lisäys, callback-funktion parametreina HTTP-pyyntö ja siihen annettava vastaus
 const createWorker = (request, response) => {
-    const {givenname, surname} = request.body // Tietokannassa tyontekija_id on laskuri (serial), joten sitä ei anneta
+    const {givenname, surname} = request.body // HTTP-viestin body:n avain-arvo-parit 
 
     pool.query('INSERT INTO tyontekija (etunimi, sukunimi) VALUES ($1, $2)', [givenname, surname], (error, results) => {
         if (error) {
             throw error
         }
-        response.status(201).send(`Uusi yöntekijä lisätty `) 
+        response.status(201).send(`Uusi yöntekijä lisätty `) // Statuskoodi ja vastausviesti
     })
 }
 ```
