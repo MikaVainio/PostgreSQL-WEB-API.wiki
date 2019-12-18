@@ -33,7 +33,8 @@ Sovellus koostuu kahdesta ohjelmamodulista. `index.js` on palvelimen pääohjelm
 
 Palvelin vastaanottaa HTTP-sanomia, joiden metodi, URL ja varsinaiseen sisältöön (body) kuuluvat avain-arvo-parit aikaansaavat tarvittavat tietokantaoperaatiot. Seuraavassa kaaviossa on kuvattu tietueen lisäys ja siihen liittyvät funktiot.
 ![](https://github.com/MikaVainio/PostgreSQL-WEB-API/blob/master/WikiSnippets/Pictures/HTTP-PDU%20(1).png)
-Palvelin lähettää asiakkaalle vastauksena HTTP-statuskoodin ja tarvittavat tiedot JSON-muodossa. Niiden muodostus tapahtuu `queries.js`-tiedostossa. Seuraavassa koodikatkelmassa on tietueen lisäykseen liittyvä koodi kokonaisuudessaan.
+
+Palvelin lähettää asiakkaalle vastauksena HTTP-statuskoodin ja tulosjoukon JSON-muodossa tai yksinkertaisen tekstimuotoisen viestin silloin, kun varsinaista tulosjoukkoa ei ole.Vastaus muodostetaan `queries.js`-tiedostossa. Seuraavassa koodikatkelmassa on tietueen lisäykseen liittyvä koodi kokonaisuudessaan.
 ```javascript
 // Uuden työntekijän lisäys
 const createWorker = (request, response) => {
