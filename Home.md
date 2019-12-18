@@ -24,3 +24,4 @@ Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rak
 ## Arkkitehtuuri
 ### Palvelimet
 ### Sovelluksen modulit
+![](https://github.com/MikaVainio/PostgreSQL-WEB-API/blob/master/WikiSnippets/Pictures/HTTP-PDU%20(1).png)
