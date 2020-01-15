@@ -1,5 +1,6 @@
 # Web API PostgreSQL-tietokantaan
 Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rakentamaan sovellusrajapintoja tietokannan ja web-sovelluksen välille. Tämä on ns. backend-sovelluksen suunnittelua ja toteuttamista. Tuotettavat tiedot ovat JSON-muodossa, jolloin ihminen kykenee jo lukemaan niitä. Kun sovellukseen lisätään frontend-koodi, voidaan luoda täydellinen selaimelta käytettävä sovellus.
+
 ![Sovelluksen palvelimet](https://github.com/MikaVainio/PostgreSQL-WEB-API/blob/master/WikiSnippets/Drawings/WepAPIServers.png)
 
 ## Käsitteet ja lyhenteet
