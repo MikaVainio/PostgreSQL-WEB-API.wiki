@@ -18,7 +18,7 @@ Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rak
 | JSON | JavaScript Object Notation on tietojen esitystapa, jossa objektiin kuuluvat ominaisuudet esitetään avain-arvopareina. Avaimet sijoitetaan lainausmerkkien sisään. Tämä poikkeaa normaalista javascriptin objektien esitystavasta. https://www.w3schools.com/js/js_json_intro.asp |
 | Middleware | Luokat tai funktiot, jotka pystyvät lukemaan ja tulkitsemaan HTTP-pyyntöjen sisältöä. |
 | Node.js | Ajoympäristö ja ekosysteemi, jonka avulla voidaan luoda palvelinsovelluksia javascript-ohjelmointikielellä. Perustuu Googlen V8 javascript-moottoriin. https://nodejs.org/en/about/ |
-| Nonblocking code | Sovellus ei jää odottamaan toiminnon valmistumista, vaan jatkaa koodin suorittamista -> asnynkroninen toiminto |
+| Nonblocking code | Sovellus ei jää odottamaan toiminnon valmistumista, vaan jatkaa koodin suorittamista -> asynkroninen toiminto |
 | REST | Representational State Transfer on arkkitehtuuri, joka määrittelee yleisellä tasolla 6 periaatetta, joiden mukaisesti web-sovellukset pitäisi rakentaa. https://en.wikipedia.org/wiki/Representational_state_transfer |
 | Router | Palvelimen toiminto, joka huolehtii asiakkaan ohjaamisesta oikealle sivulle tai oikean datan lähettämisestä HTTP-pyyntöön sisältyneen URL:n perusteella. |
 # Määrittely ja suunnittelu
