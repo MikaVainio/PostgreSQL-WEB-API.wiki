@@ -12,12 +12,12 @@ Tämän sovelluksen ja siihen liittyvien harjoitusten tarkoituksena on oppia rak
 | Blocking code | Sovellus odottaa toiminnon päättymistä, ennen kuin se jatkaa muun koodin suorittamista. -> Synkroninen toiminto |
 | Call back | Funktiolle annetaan parametriksi toinen funktio. Ohjelman suoritus voi jatkua ennen kuin parametriksia annetun funktion suoritus on päättynyt. |
 | CRUD | Create, Read, Update and Delete. Tietojen lisääminen, lukeminen ja poistaminen. Viittaa tietovarastojen perustoimintoihin. |
-| ES6 | ECMAScript version 6 on European Computer Manufacturers Association -järjestön standardi, joka määrittelee javascript-koodin ominaisuudet ja syntaksin. Harjoituksissa on käytetty tätä syntaksia. Vanhemmissa ohjeissa saattaa olla erilainen syntaksi, mutta koodi toimii edelleen. ES6 on vuodelta 2015. http://www.ecma-international.org/ecma-262/6.0/ |
+| ES6 | ECMAScript version 6 on European Computer Manufacturers Association -järjestön standardi, joka määrittelee JavaScript-koodin ominaisuudet ja syntaksin. Harjoituksissa on käytetty tätä syntaksia. Vanhemmissa ohjeissa saattaa olla erilainen syntaksi, mutta koodi toimii edelleen. ES6 on vuodelta 2015. http://www.ecma-international.org/ecma-262/6.0/ |
 | Front end | Sovelluksen osa, joka tarjoaa käyttöliittymät ja selaimessa suoritettavat sovelluksen osat. |
 | HTTP | Hyper Text Transfer Protocol määrittelee selaimen ja web-palvelimen välisen liikenteen muodon. Selain lähettää palvelimelle erilaisia pyyntöjä (request) ja saa niihin vastauksia (response) https://tools.ietf.org/html/rfc2616 |
-| JSON | JavaScript Object Notation on tietojen esitystapa, jossa objektiin kuuluvat ominaisuudet esitetään avain-arvopareina. Avaimet sijoitetaan lainausmerkkien sisään. Tämä poikkeaa normaalista javascriptin objektien esitystavasta. https://www.w3schools.com/js/js_json_intro.asp |
+| JSON | JavaScript Object Notation on tietojen esitystapa, jossa objektiin kuuluvat ominaisuudet esitetään avain-arvopareina. Avaimet sijoitetaan lainausmerkkien sisään. Tämä poikkeaa normaalista JavaScriptin objektien esitystavasta. https://www.w3schools.com/js/js_json_intro.asp |
 | Middleware | Luokat tai funktiot, jotka pystyvät lukemaan ja tulkitsemaan HTTP-pyyntöjen sisältöä. |
-| Node.js | Ajoympäristö ja ekosysteemi, jonka avulla voidaan luoda palvelinsovelluksia javascript-ohjelmointikielellä. Perustuu Googlen V8 javascript-moottoriin. https://nodejs.org/en/about/ |
+| Node.js | Ajoympäristö ja ekosysteemi, jonka avulla voidaan luoda palvelinsovelluksia JavaScript-ohjelmointikielellä. Perustuu Googlen V8 JavaScript-moottoriin. https://nodejs.org/en/about/ |
 | Nonblocking code | Sovellus ei jää odottamaan toiminnon valmistumista, vaan jatkaa koodin suorittamista -> asynkroninen toiminto |
 | REST | Representational State Transfer on arkkitehtuuri, joka määrittelee yleisellä tasolla 6 periaatetta, joiden mukaisesti web-sovellukset pitäisi rakentaa. https://en.wikipedia.org/wiki/Representational_state_transfer |
 | Router | Palvelimen toiminto, joka huolehtii asiakkaan ohjaamisesta oikealle sivulle tai oikean datan lähettämisestä HTTP-pyyntöön sisältyneen URL:n perusteella. |
@@ -28,7 +28,7 @@ Tietokantaan halutaan syöttää tarkastuskäyntien tietoja. Pääasiallisena la
 ## Arkkitehtuuri
 Palvelimet perustuvat avoimeen lähdekoodiin. Tietokantapalvelimena on PostgreSQL-palvelin, jonka tietoja käsitellään SQL-komennoilla. Palvelimen pääkäyttö ja pääosa raportoinnista hoidetaan erillisillä sovelluksilla. Pääkäyttö tapahtuu PG Admin ohjelmalla. Raportoinnissa käytetää PowerPivot for Excel -laajennusta [Npgsql](https://www.npgsql.org/)-rajapinnan kautta. Raportointi on rajattu tämän harjoituksen ulkopuolelle. Tietokantapalvelimen ja backend-palvelmimen välinen yhteys toteutetaan [Node-postgres-kirjaston](https://node-postgres.com/) avulla.
 
-REST-API-rajapinnan palvelut tuotetaan [Node.js](https://nodejs.org/en/about/)-pohjaisella [Express-kirjastoon](https://expressjs.com/) pohjautuvan HTTP-palvelimen avulla. Tietoja HTTP-palvelimen ja -asiakkaan välillä välitetään JSON-muodossa. Palvelimen ohjelmointikielenä on Javascript (ES6) ja palvelimen asynroniset toiminnot on toteutettu callback-funtioita käyttämällä.  
+REST-API-rajapinnan palvelut tuotetaan [Node.js](https://nodejs.org/en/about/)-pohjaisella [Express-kirjastoon](https://expressjs.com/) pohjautuvan HTTP-palvelimen avulla. Tietoja HTTP-palvelimen ja -asiakkaan välillä välitetään JSON-muodossa. Palvelimen ohjelmointikielenä on JavaScript (ES6) ja palvelimen asynroniset toiminnot on toteutettu callback-funtioita käyttämällä.  
 ### Palvelimet
 ### Sovelluksen modulit
 Sovellus koostuu kahdesta ohjelmamodulista. `index.js` on palvelimen pääohjelma, joka huolehtii myös reititityksestä. `queries.js` on moduli, joka tarjoaa yhteyden tietokantaan.
@@ -46,7 +46,7 @@ const createWorker = (request, response) => {
         if (error) {
             throw error
         }
-        response.status(201).send(`Uusi yöntekijä lisätty `) // Statuskoodi ja vastausviesti
+        response.status(201).send(`Uusi työntekijä lisätty `) // Statuskoodi ja vastausviesti
     })
 }
 ```
